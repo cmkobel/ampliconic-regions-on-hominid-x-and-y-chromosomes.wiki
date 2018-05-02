@@ -1,0 +1,1 @@
+This is a bioinformatics bachelor project by Carl M. Kobel at BiRC, AU
