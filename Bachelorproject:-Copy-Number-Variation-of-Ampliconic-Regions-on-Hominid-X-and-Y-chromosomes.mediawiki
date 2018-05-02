@@ -1,7 +1,7 @@
 
 
 
-== Abstract ==
+= Abstract =
 During this bachelorproject we assembled an artificial chromosome consisting of several ampliconic genes in various hominids.<ref name="LoC">[https://www.loc.gov/about/ Library of Congress]</ref>
 
 __TOC__
