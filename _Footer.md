@@ -1,1 +1,1 @@
-This is a bioinformatics bachelor project by Carl M. Kobel at BiRC, AU
+This is a bioinformatics bachelor project by Carl M. Kobel at [BiRC](https://birc.au.dk/), [AU](https://au.dk)
