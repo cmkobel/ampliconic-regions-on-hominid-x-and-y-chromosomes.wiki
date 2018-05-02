@@ -26,5 +26,6 @@ The Sun is pretty big.<ref>E. Miller, ''The Sun'', (New York: Academic Press, 20
 <references />
 
 =Additional Resources=
+*[https://github.com/cmkobel/ampliconic-regions-on-hominid-x-and-y-chromosomes Associated code]
 *[https://docs.google.com/spreadsheets/d/1pr2ad8BW6Gkl3Nk711QI_CJpK0dgDNlXyQdMo_Dw1AU/edit?usp=sharing  List of selected orthologs]
-*[https://github.com/cmkobel/ampliconic-regions-hominid-x-y Associated code]
+
