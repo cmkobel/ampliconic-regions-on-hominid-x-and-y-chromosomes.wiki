@@ -1,8 +1,8 @@
-= Bachelorproject: Ampliconic Regions on Hominid X and Y chromosomes =
+
 
 
 == Abstract ==
-During this bachelorproject we assembled an artificial chromosome consisting of several ampliconic genes in various hominids.
+During this bachelorproject we assembled an artificial chromosome consisting of several ampliconic genes in various hominids.<ref name="LoC">[https://www.loc.gov/about/ Library of Congress]</ref>
 
 __TOC__
 = Introduction =
