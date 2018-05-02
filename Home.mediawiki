@@ -1,0 +1,3 @@
+[https://github.com/cmkobel/ampliconic-regions-on-hominid-x-and-y-chromosomes/wiki/Bachelorproject:-Ampliconic-Regions-on-Hominid-X-and-Y-chromosomes Read the bachelorproject] or
+
+[https://github.com/cmkobel/ampliconic-regions-on-hominid-x-and-y-chromosomes see the code]
