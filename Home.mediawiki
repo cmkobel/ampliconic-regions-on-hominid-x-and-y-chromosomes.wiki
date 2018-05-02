@@ -1,4 +1,4 @@
 This is not really a wiki.
-I'm just using GitHubs wiki support to write my bachelor project - Because I like to keep everything in one place.
+I'm just using GitHub's wiki support to write my bachelor project - Because I like to keep everything together in one place.
 
 [https://github.com/cmkobel/ampliconic-regions-on-hominid-x-and-y-chromosomes/wiki/Bachelorproject:-Ampliconic-Regions-on-Hominid-X-and-Y-chromosomes Read the bachelorproject]
